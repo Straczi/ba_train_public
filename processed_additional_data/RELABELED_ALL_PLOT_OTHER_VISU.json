@@ -1,0 +1,1002 @@
+[
+  {
+    "content": "Show the trend about the average of the number of attendance at home games change over the years, bin year into year interval, sort x axis from high to low order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many departments are built in each year? Group by creation time in a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Plot year by the average of attendance as a line chart",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show how many competitions are held in each year with a line chart, and could you rank by the X in ascending?",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "On what day was the order with invoice number 10 placed, and count them by a line chart",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the trend about the frequency of the claim dates.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "A line chart shows the trend of the amount of Start_from over Start_from bin start_from by time.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of accounts for all accounts by the customer with first name 'Meaghan' opened in each day. Bin the account open day by year interval in a bar chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show all the actual delivery dates and bin by year in a line chart, and list by the X from low to high.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Find the dates of the tests taken with result \"Pass\", and count them by a line chart, could you rank in desc by the x axis?",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show all the planned delivery dates and bin by year in a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many mills of 'Grondzeiler' type are built in each year? Give me the trend, rank from low to high by the x-axis.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees whose salary is in the range of 8000 and 12000 and commission is not null or department number does not equal to 40, visualize a line chart about the change of commission_pct over hire_date , and sort X-axis from low to high order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "A line chart shows the change of the sum of monthly_rental over date_address_to , and group by attribute date_address_to",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "A line chart shows the trend of monthly_rental over date_address_from .",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "List the actual delivery date for all the orders with quantity , and count them by a line chart",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show me the trend using a line chart that group and count payment date, and then sort the bars in ascending order of date.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the working years of managers in descending order of their level, and count them by a line chart",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Visualize the general trend of how many courses over the year, and could you show X in asc order please?",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the trend about the frequency of the claim dates, and list by the X from low to high.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "I want to see trend of the number of date of notes by date of notes",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of documents in different ending date and group by ending date with a line chart, and display in desc by the X.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees who did not have any job in the past, a line chart shows the change of department_id over hire_date",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show all dates of transactions whose type code is \"SALE\", and count them by a line chart, order by the X from low to high.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show birthdates of the professors in charge of ACCT-211 and bin the date by year interval in a line chart, display X-axis in asc order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees whose salary is in the range of 8000 and 12000 and commission is not null or department number does not equal to 40, for department_id, hire_date, visualize the trend, I want to sort by the X-axis from low to high.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Return a trend line with sorting the payment day in ascending order to show the total amount of payment by each payment day.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees who did not have any job in the past, visualize a line chart about the change of employee_id over hire_date , display by the HIRE_DATE in descending.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "What is the date of birth of every customer whose status code is 'Good Customer', and count them by a line chart, list X-axis in descending order please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "List the number of games in each season with a line chart, show by the X-axis in ascending.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Return a line chart on how many players enter hall of fame each year?",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "I want to see trend of the number of season by season",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Return a line chart about the change of the sum of Employee_ID over Start_from bin start_from by time, and display Start_from from high to low order please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many dogs departed in each day? Visualize with a line chart that groups by departed date, display in asc by the X-axis.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "What are the number of the dates of birth of entrepreneurs with investor \"Simon Woodroffe\" or \"Peter Jones\"?, and could you list x axis in ascending order please?",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of races that had any driver whose forename is Lewis in each year with a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Please tell the salary of each hire date using a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many treatments in each day? Return a line chart that groups by date of treatment, and I want to sort by the date_of_treatment in ascending.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "What are the payment date of the payment with amount paid higher than 300 or with payment type is 'Check, and count them by a line chart, order x-axis in ascending order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Draw a line chart about the change of the average of Shop_ID over Start_from bin start_from by time, show x-axis in asc order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Can you draw the trend of how many date from over the date from?, and display in ascending by the X.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Find all the distinct visit dates, and count them by a line chart",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Can you draw the trend of the average of capacity over the openning year?, and sort by the x axis in desc.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many dogs who have gone through a treatment arrived in each day? Return a line chart that groups by arrived date, and sort X in asc order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Tell me the trend about the claim dates using a trend line, and sort by the Date_Claim_Settled in desc.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show me a line chart of how the number of open date change over the open date",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "What is the average weight of cars each year.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees who did not have any job in the past, return a line chart about the change of department_id over hire_date , list HIRE_DATE in descending order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show me trends of the average weight change over year, and could you sort binning year in asc order?",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Plot date arrived by how many date arrived as a trend line",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Given a line chart about the maximum price of wines for each year, I want to show in descending by the x-axis please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many documents are created in each day? Bin the document date by year interval with a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of documents in different starting date and group by starting date with a line chart, list by the X from low to high.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Give me the dates when the max temperature was higher than 85, and count them by a line chart, order by the x axis in asc.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show me the frequency of those years (bin year into year interval) that the team Boston Red Stockings won in the postseasons with a bar chart, I want to order by the x axis in desc please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For each year, bin the year into day of the week interval, and return the average of the number of times the team Boston Red Stockings won in the postseasons using a line chart, show by the x-axis from low to high.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of races that had any driver whose forename is Lewis in each year with a line chart, show in descending by the X-axis.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show how many documents are stored and bin by year in a line chart, and rank by the x-axis in desc.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees who did not have any job in the past, draw a line chart about the change of employee_id over hire_date .",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many documents in different ending date? Return a line chart grouping by ending date.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show me a line chart of the mean weight change over the year, binning by year",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For directors who had more than one movie, bin the dates of release into Year interval and them compute the total number of movies in each year bucket. Show me the result using a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those dates with a max temperature greater than or equal to 80, I would like a line chart to show the tendency, and order X-axis from low to high order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the trend about the total average number of attendance at home games change over the years, bin year into year interval, and could you rank in ascending by the year?",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show me the trend about the sum of Shop_ID over Start_from bin start_from by time with a line chart, I want to display by the x-axis from low to high please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many accounts are opened in each year? Show a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Bin all date of transactions into the YEAR interval, and sum the share count of each bin What is the trend?, and order by the X-axis from high to low please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of the dates of transactions if the share count is bigger than 100 or the amount is bigger than 1000, and list by the date_of_transaction in desc.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees who did not have any job in the past, give me the trend about salary over hire_date , could you sort x-axis from low to high order?",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of races that had any driver whose forename is Lewis in each year with a line chart, and could you order by the X in asc?",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For all employees who have the letters D or S in their first name, show me the trend about salary over hire_date with a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "What is the average prices of wines for each each Visualize by line chart, and rank from high to low by the x axis.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Plot sum capacity over openning year in a line chart, I want to display by the X in descending.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees who was hired before 2002-06-21, a line chart shows the change of commission_pct over hire_date",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "I want to see trend of the number of open date by open date",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of documents in different ending date and bin ending date by year interval with a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For all employees who have the letters D or S in their first name, for manager_id, hire_date, visualize the trend.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Give me a tendency forwhat is the average weight of cars each year?, display in desc by the Year.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "What are the number of the dates of the assessment notes?, sort by the x-axis from high to low please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "What are the dates of transactions with at least 100 share count or amount bigger than 100, and count them by a line chart, and I want to display by the x-axis in desc please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees who did not have any job in the past, draw a line chart about the change of commission_pct over hire_date , display X-axis in asc order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "I want to see trend of the number of yearid by yearid, and I want to show in desc by the X.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Give me a line chart about each year's maximum score .",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of documents in different starting date and bin starting date by year interval with a line chart, and list x axis in descending order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Return the number of the date of birth for all the guests with gender code \"Male\", list x axis in descending order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "I want to see trend of the average of budget in billions by creation, order in ascending by the x axis.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many courses are in the Psychology department for each year? Return a line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "On which days more than one revisions were made on catalogs, bin the date into weekday interval and count them to show the trend.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Visualize a line chart about the change of the sum of Employee_ID over Start_from bin start_from by time, display in asc by the x-axis.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show me a line chart of how the number of creation change over the creation, sort by the Creation in descending.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For all employees who have the letters D or S in their first name, show me the trend about employee_id over hire_date with a line chart, and list in desc by the x axis please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "What is the average prices of wines for each each. Visualize by line chart.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Plot how many date in location from over date in location from in a line chart",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Line chart, let hire data as X and salary as Y, and filter for employees without the letter M in their first name.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show all calendar dates and bin by year in a line chart, list by the Calendar_Date from low to high.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Can you draw the trend of how many date in locaton to over the date in locaton to?, order Date_in_Locaton_To in ascending order please.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "How many courses are in the Psychology department for each year? Return a line chart, I want to rank X in descending order.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For all employees who have the letters D or S in their first name, return a line chart about the change of commission_pct over hire_date , sort by the x axis in ascending.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "For those employees who did not have any job in the past, give me the trend about department_id over hire_date , display in ascending by the HIRE_DATE.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Return a line chart about the change of the average of Shop_ID over Start_from bin start_from by time.",
+    "sentiment": "PLOT_VISU"
+  },
+  {
+    "content": "Show the number of transactions with transaction type code \"SALE\" for different investors if it is larger than 0 in a scatter chart",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees whose salary is in the range of 8000 and 12000 and commission is not null or department number does not equal to 40, give me the comparison about the sum of department_id over the job_id , and group by attribute job_id.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Group by the local authorities and count the number of local authorities, and then group by services.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Count different addresses of each school with a bar chart, display in desc by the total number.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Visualize the title and their total smallest ratings of the movie using a bar chart, show bar in desc order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the number of courses provided in each year with a group line chart that groups by semester, and I want to sort in asc by the X.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Plot the number of investor details by grouped by investor details as a bar graph",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many sections does each course has Visualize by bar chart, could you display in ascending by the X-axis please?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "A bar chart showing how many debates are held for each venue, and list how many venue in descending order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show me a bar chart about the number of areas for all appellations, and I want to show y axis in ascending order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Compare the total number of locations in each location using a bar graph, rank from high to low by the y axis please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "List the dog name and weight of the dogs who have been abandoned in a bar chart, could you rank total number in asc order?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Create a bar chart showing how many class across class, sort y axis from low to high order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Bar chart x axis location y axis how many location",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees whose salary is in the range of 8000 and 12000 and commission is not null or department number does not equal to 40, visualize a bar chart about the distribution of hire_date and the sum of manager_id bin hire_date by weekday.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Please show me how many employees working on different countries using a bar chart, and display from high to low by the total number.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees who did not have any job in the past, show me about the distribution of hire_date and the average of manager_id bin hire_date by time in a bar chart, I want to display Y-axis in descending order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of heads of departments born in each state with a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many courses for each course description? Show me a bar chart, list names in ascending order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many professors whose office is located in DRE 102 are hired in each month? Return a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "A bar chart for finding the number of the the date of enrollment of the \"Spanish\" course.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees who did not have any job in the past, a scatter chart shows the correlation between employee_id and manager_id .",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show all cities and corresponding number of students by a bar chart, and I want to display by the Y in desc.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Bin the hire date into the day of week interval, and then calculate the total salary of employees in each day for a bar chart, note that just select those employees without the letter M in their first name.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return a bar chart about the distribution of All_Road and School_ID , and could you sort total number from high to low order?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "A bar chart for what are the number of the purchase details of transactions with amount bigger than 10000?, and I want to show by the X from high to low please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show each location and the number of cinemas there by a bar chart, could you show in desc by the Y?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return a bar chart showing the number of documents stored in each weekday, and list in asc by the Y please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of documents for each document name in a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What is the average song rating for each language Plot them as bar chart, could you list from high to low by the total number?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What are the nationalities and their average ages of journalists Show me a bar chart, order in descending by the names.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What is the code of each location and the number of documents in that location Show bar chart, sort in ascending by the x axis.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees whose salary is in the range of 8000 and 12000 and commission is not null or department number does not equal to 40, visualize a bar chart about the distribution of job_id and the average of salary , and group by attribute job_id, list Y-axis from high to low order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return a bar chart showing the number of templates with a version number greater than 5 for each template type code, and I want to rank by the y-axis from high to low.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "A scatter plot shows the correlation between grade and the total number of students in the grade.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Please compare the number of the church by open date (bin into the weekday) using a bar chart, and order total number from high to low order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of assets and group by asset make in a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of the dates of transactions if the share count is bigger than 100 or the amount is bigger than 1000, could you list from high to low by the Y?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Use a bar chart to show the number of start dates of all the apartment bookings made by guests with gender code \"Female\" for each weekday, sort by the y-axis from high to low please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Bar chart x axis start from y axis the number of start from",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "A bar chart for what are the number of the last names for all scholarship students?, and rank total number in desc order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What is the sum of credit value of courses with more than one prerequisite for each department? Return a bar chart, and sort by the y axis in desc please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of courses for each office in a bar chart, and I want to display X in ascending order please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Bar chart of total number of number of platforms from each location",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the oldest age for students with different sex in a bar chart, I want to show from high to low by the names.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show me a bar chart for what is the project id and detail for the project with at least two documents?, and could you display X-axis in descending order?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those records from the products and each product's manufacturer, visualize a bar chart about the distribution of founder and the sum of code , and group by attribute founder, and I want to sort in desc by the bar.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show how many delegates in each party with a pie chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Draw a bar chart of operating system versus the total number, display from high to low by the names please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many companies without a gas station in each main industry? Draw a bar chart, and display by the total number in asc.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees who was hired before 2002-06-21, return a scatter chart about the correlation between manager_id and department_id .",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For all employees who have the letters D or S in their first name, give me the comparison about the sum of employee_id over the hire_date bin hire_date by time, sort from high to low by the y axis.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many students are affected by each allergy type.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many bookings does each booking status have? List the booking status code and the number of corresponding bookings, sort booking_status_code from low to high order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of companies each investor has invested with a bar chart, I want to order by the total number in asc.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Give me a bar chart for how many date of transaction of each date of transaction",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees who was hired before 2002-06-21, show me about the distribution of hire_date and the amount of hire_date bin hire_date by time in a bar chart, sort in descending by the y-axis please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the first name of students who are living in the Smith Hall, and count them by a bar chart, could you list in ascending by the total number please?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many events have each participants attended? Show their total number by each participant type code using a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees who was hired before 2002-06-21, show me about the distribution of job_id and the average of manager_id , and group by attribute job_id in a bar chart, and show by the Y-axis from high to low.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return a bar chart about the distribution of password and author_tutor_ATB .",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What are the last names and ages of the students who are allergic to milk and cat? Plot them as bar chart, show from high to low by the x axis.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show me total number of vote id by state in a histogram, and could you rank x axis from high to low order please?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many documents for different document name? Draw a bar chart, and rank Document_Name in desc order please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the names of countries and the average speed of roller coasters from each country Plot them as bar chart, and could you show y-axis from high to low order?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Give me the names and prices of furnitures which some companies are manufacturing with a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of date account opened from each date account opened, and rank by the y-axis in asc.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the number of male students (with sex M) from each city in a bar chart, could you show in desc by the Y-axis please?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Does it have something interesting about the employee id and the salary? First show me a scatter chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many courses are provided in each year? Visualize with a group line chart grouping by semester, I want to order X from in desc order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For each continent where the average life expectancy is shorter than 72, draw a bar chart to show their average life expectancy, and display by the Continent from high to low.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What is the total rating of channel for each channel owner Plot them as bar chart, and sort bar from high to low order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many faculty members does each building have? List the result with the name of the building. Visualize by bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Bar graph to show mean product price from different product type code, rank Y-axis from high to low order please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What are the number of the names of all products?, and show in asc by the Y.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees who do not work in departments with managers that have ids between 100 and 200, a bar chart shows the distribution of first_name and commission_pct , show total number in descending order please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Draw a bar chart about the distribution of date_address_to and the amount of date_address_to bin date_address_to by weekday.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For each county, find the name of the county and the number of delegates from that county. Show bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For each position, what is the minimum time students spent practicing Plot them as bar chart, and display by the y-axis in asc.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Give me a pie chart showing the number of engineers for different skill description, display by the total number in asc please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For each title, use a bar chart to show the number of films, list from low to high by the x axis please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the number of funiture types produced by each manufacturer as well as the company names Show bar chart, and show by the Y-axis in ascending.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Bar chart x axis type y axis the total number",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Plot the total number by grouped by industry as a bar graph",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "I want to know the proportion of the maximum net worth for each citizenship.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What are the ids and names of the companies that operated more than one flight, and order bars in ascending order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the order ids and the number of invoices for each order with a scatter chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the relationship between card id and card number and group by card type code in a group scatter chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "List the number of invoices from the US, grouped by state Visualize by bar chart, sort in asc by the total number.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees who do not work in departments with managers that have ids between 100 and 200, visualize a bar chart about the distribution of phone_number and department_id , and order y-axis from low to high order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Visualize a bar chart for how many rooms cost more than 120, for each different decor?, and list by the Y in descending.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of documents for different budget type description in a pie chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many dorms are there for each gender? Show me a bar chart, I want to list from high to low by the y-axis.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the maximum capacity among rooms in each building with a bar chart, list by the names in ascending please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return a histogram on how many students are from each city, and which cities have more than one cities?, and I want to sort by the Y from low to high.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show last names for all student who are on scholarship, and count them by a bar chart",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the relationship between the rank and market values of the companies in the banking industry and group by company with a group scatter chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return the number of the countries of the mountains that have a height larger than 5000, display from high to low by the bar.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees who do not work in departments with managers that have ids between 100 and 200, visualize a bar chart about the distribution of hire_date and the sum of manager_id bin hire_date by time, and order by the y axis in ascending.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show me minimal weight by sex in a histogram, I want to order names in ascending order please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Give the name of each department and the number of employees in each in a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find all dates of the logs for the problem whose id is 10, show me a bar chart that bins the dates into the weekday interval, and counts the dates.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show all paragraph texts for the document \"Customer reviews\", and count them by a bar chart, could you display in descending by the y-axis?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Bar chart x axis customer status code y axis the total number, and sort from low to high by the names.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "A bar chart showing the sum of capacity of cinemas open for each year, and could you show y axis from high to low order?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What is average age for different job title. Show the proportion.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "I want to see trend count(*) over year by semester, binning year and show the x axis in asc order please.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of courses each instructor taught in a bar chart, show in asc by the X.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Visualize a bar chart for what are the ids and trade names of the medicine that can interact with at least 3 enzymes?, could you display Y-axis in ascending order?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the number of delegates in each committee with a bar chart, and could you order y axis in ascending order please?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What are the correlation between the height and prominence of mountains which do not belong to the range 'Aberdare Range'? Plot the result by a scatter chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "How many faculty members do we have for each rank? render a bar chart, and sort from high to low by the Y.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Plot how many name by grouped by name as a bar graph, order in ascending by the x-axis.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "List the dog name and age of the dogs who have been abandoned in a bar chart, rank total number in descending order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return a bar chart about the distribution of Time and meter_100 , and show meter_100 from high to low order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Create a bar chart showing the number of date claim made across date claim made, could you list y-axis from low to high order?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Bar chart x axis other account details y axis how many other account details, display y-axis in asc order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Draw a bar chart for how many people are under 40 for each gender?, and rank in desc by the x-axis.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Give me a bar chart for employee_id of each last name, could you order in asc by the x-axis?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Stacked bar chart of the number of left office for with each Minister in each left office, could you sort by the Y in descending please?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Display a bar chart for what is the name of each aircraft and how many flights does each one complete?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the id and local authority of the station whose maximum precipitation is higher than 50. Plot them as pie chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Draw a bar chart for how many people are there of each nationality?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return a pie chart showing the number of templates with a version number greater than 5 for each template type code.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those records from the products and each product's manufacturer, give me the comparison about the average of code over the headquarter , and group by attribute headquarter by a bar chart, and order from low to high by the bar.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show me about the correlation between address_id and monthly_rental , and group by attribute other_details in a scatter chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the number of courses for each subject in a bar chart, and order by the x axis in ascending.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What are the names and account balances of customers with the letter a in their names, list by the x axis in asc.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "A bar chart for showing the number of the working years of managers in descending order of their level.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the number of courses for each subject in a bar chart, and rank from high to low by the bars.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Find the average age for each type of pet. Visualize them as a pie chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What is the number of booking start dates of the apartments with more than 2 bedrooms for each weekday? Show me a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "what are the different product names? What is the average product price for each of them?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For each building, show the name of the building and the number of institutions in it Plot them as bar chart, and could you show bars in desc order?",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show me the total number by product category in a histogram, and I want to sort in asc by the x-axis.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What is the number of singers for each country? Show a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Please compare the number of floors for all street address using a bar chart, and order by the number of floors.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the correlation between statement id and account detail and group by statement detail in a group scatter chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return a bar chart about the distribution of Sex and the average of Weight , and group by attribute Sex.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those records from the products and each product's manufacturer, give me the comparison about the sum of price over the name , and group by attribute name by a bar chart, sort X-axis from high to low order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Which workshop groups have bookings with status code \"stop\"? Give me the names, and count them by a bar chart",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show the total salary by each hire date of employees, and please bin the hire date into the day of week interval for showing a bar chart, sort by the Y in asc.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "What is the total number of captains in each rank and class? Let class as X-axis, and categorize by rank with a stacked bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Show me about the proportion of ACC_Percent and ACC_Percent in a pie chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Bar chart x axis meter 600 y axis id, sort X-axis in descending order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For those employees who do not work in departments with managers that have ids between 100 and 200, a bar chart shows the distribution of phone_number and manager_id , and sort by the x-axis in desc.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Visualize the average experience working length of journalists working on different role type using a pie chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "For all employees who have the letters D or S in their first name, show me about the distribution of hire_date and the amount of hire_date bin hire_date by weekday in a bar chart.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Return the booking end dates for the apartments that have type code \"Duplex\" and bin the year into weekday interval with a bar chart, and sort the number of booking start date in asc order.",
+    "sentiment": "OTHER_VISU"
+  },
+  {
+    "content": "Display a bar chart for how many orchestras does each record company manage?, display by the Y in ascending.",
+    "sentiment": "OTHER_VISU"
+  }
+]

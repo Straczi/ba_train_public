@@ -1,0 +1,11 @@
+{
+  "model_id": "model_repo/distilbert-base-uncased",
+  "only_keep_best": false,
+  "train_data_location": "/Users/vwed236/dev/sent_analysis_playground/processed_additional_data/RELABELED_ALL_TABLE_VISU.json",
+  "per_param_n": 5,
+  "epochs": 10,
+  "output_dir": "shufflemodels_retrain_missing/distilbert-base-uncased_TABLE_VISU",
+  "learning_rate": 1e-5,
+  "batch_size": 4,
+  "weight_decay": 0.01
+}

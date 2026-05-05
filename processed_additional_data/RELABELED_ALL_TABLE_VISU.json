@@ -1,0 +1,634 @@
+[
+  {
+    "content": "Make an excel with the name, origin and owner of each program.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the publication dates of publications with 3 lowest prices.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the date of perpetrators in descending order of the number of people killed.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the names of all distinct medications, ordered in an alphabetical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which projects have no outcome? Make a Table with the project details.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which department has more than 1 head at a time? Make an excel with the id, name and the number of heads.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the name of the phone model launched in year 2002 and with the highest RAM size.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the enrollment for each school that does not have \"Catholic\" as denomination.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the name of enzymes in descending lexicographical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "What is the cmi cross reference id that is related to at least one council tax entry? Create a matrix with the cross reference id and source system code.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the name of the company that produced more than one phone model.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with email address and birthday of customer whose first name as Carole.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with all restaurant types.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "What is the tax source system code related to the benefits and overpayments? Make an excel with the code and the benifit id, order by benifit id.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the name of tracks belongs to genre Rock or genre Jazz.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which room has cheapest base price? Make a Table with the room's name and the base price.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with all the log ids and their descriptions from the problem logs.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the names of all scientists sorted in alphabetical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the order id, customer id for orders in Cancelled status, ordered by their order dates.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the name of the shop with the latest open year.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with all female students age is older than 18 who is not majoring in 600. Make a Table with students' first name and last name.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which room has the highest rate? Make a Table with the room's full name, rate, check in and check out date.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the age of all music artists.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the dates of games by the home team name in descending order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with all media types.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which model has the least amount of RAM? Create a matrix with the model name and the amount of RAM.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the name of tracks belongs to genre Rock or media type is MPEG audio file.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which restaurants have highest rating? Create an excel with the restaurant name and its rating.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the nominees that have been nominated more than two musicals.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the countries having more than 4 addresses listed.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the name of all the distinct customers who have orders with status \"Packing\".",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the names of all distinct wines in alphabetical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which authors have first name \"Amal\"? Make an excel with their last names.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with all product names in ascending order of price.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the service id and details for the events.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the asset id, details, make and model for every asset.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the project details of the projects which did not hire any staff for a researcher role.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the details of the customers who do not have any policies.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the names of climbers whose country is not Switzerland.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the names of all the channels owned by either CCTV or HBS",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the names of climbers in descending order of points.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "How many residents does each property have? Create a table with property id and resident count.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "What is the maximum total amount paid by a customer? Create a matrix with the customer id and amount.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with all club names in ascending order of start year.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the writers who have written more than one book.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which customer had at least 2 policies but did not file any claims? Create an excel with the customer details and id.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with all information about the assessment notes sorted by date in ascending order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the names of the employees who authorized the destruction of documents and the employees who destroyed the corresponding documents.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the locations of schools that do not have any player.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the project details of the project both producing patent and paper as outcomes.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the name and the number of stations for all the cities that have at least 15 stations.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the brands of lenses that took both a picture of mountains with range 'Toubkal Atlas' and a picture of mountains with range 'Lasta Massif'",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Find all the films longer than 100 minutes, or rated PG, except those who cost more than 200 for replacement. Make a Table with the titles.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the dates of debates with number of audience bigger than 150",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which language does the film AIRPORT POLLOCK use? Create a table with the language name.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the id of students who attended some courses?",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the names of courses in alphabetical order?",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the number of invoices from Chicago, IL.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the names of all the distinct customers who bought a keyboard.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with document id of documents status is done and document type is Paper and the document is shipped by shipping agent named USPS.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which film actor (actress) starred the most films? Create a table with his or her first name, last name and actor id.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with all info about all people.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with all the distinct cities",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which Advisor has most of students? Create a matrix with advisor and the number of students.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the name of staff who has been assigned multiple jobs.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the names of people that are not employed by any company",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with all employees in the circulation history of the document with id 1. Create a table with the employee's name.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Among those engineers who have visited, which engineer makes the least number of visits? Create an excel with the engineer id, first name and last name.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the official name and status of the city with the largest population.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the council tax ids and their related cmi cross references of all the parking fines.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the branch name and city without any registered members.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the name for storms and the number of affected regions for each storm.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the titles of all items in alphabetic order .",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the status shared by more than two roller coaster.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the research staff details, and order in ascending order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Find all phones that have word 'Full' in their accreditation types. Create an excel with the Hardware Model name and Company name.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "What is the average base price of different bed type? Make a Table with bed type and average base price.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which film has the most number of actors or actresses? Create a matrix with the film name, film id and description.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the name of a building along with the name of a company whose office is in the building.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the name of albums that are released by aritist whose name has 'Led'",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the titles of the papers whose authors are from the institution \"Indiana University\".",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the document ids for any documents with the status code done and the type code paper.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "which shop has happy hour most frequently? Make an excel with its id and number of happy hours.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with phone number and email address of customer with more than 2000 outstanding balance.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the description of all aircrafts.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which employee has showed up in most circulation history documents. Make an excel with the employee's name and the number of drafts and copies.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the first and last name of students who are not living in the city with code HKG, and sorted the results by their ages.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the top 5 genres by number of tracks. Create a matrix with genres name and total tracks.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the names of editors who are older than 25.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "A list of the top 5 countries by number of invoices. Create a table with country name and number of invoices.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with all the characteristic names and data types of product \"cumin\".",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with all information about courses sorted by credits in the ascending order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the text of all tweets in the order of date.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with all the scientists' names, their projects' names, and the hours worked by that scientist on each project, in alphabetical order of project name, and then scientist name.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the id of students who attended statistics courses in the order of attendance date.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with names of all pilot aged 30 or younger in descending alphabetical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with roles that have more than one employee. Create an excel with the role description and number of employees.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "How many assets can each parts be used in? Make an excel with the part name and the number.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the name of artworks whose type is not \"Program Talent Show\".",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the name of all products along with the number of complaints that they have received.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with all program origins in the alphabetical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the name of physicians who never took any appointment.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the hardware model name and company name for the phone whose screen mode type is \"Graphics.\"",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the company name and rank for all companies in the decreasing order of their sales.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the date the claim was made, the date it was settled and the amount settled for all the claims which had exactly one settlement.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the names of phones that are not on any market.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "How many engineers did each staff contact? Make an excel with both the contact staff name and number of engineers contacted.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the season, home team, away team of all the games.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the name, born state and age of the heads of departments ordered by age.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the clubs that have at least a member with advisor \"1121\".",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with Aerosmith's albums.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with all countries of markets in ascending alphabetical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the names of technicians who have not been assigned to repair machines.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with all the possible ways to get to attractions, together with the number of attractions accessible by these methods.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the names of wrestlers in descending order of days held.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with all department names ordered by their starting date.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the companies and the investors of entrepreneurs.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the names of representatives that have not participated in elections listed here.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the forename and surname of all distinct drivers who once had laptime less than 93000 milliseconds?",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Find out 5 customers who most recently purchased something. Create a table with customers' first and last name.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the names of players that do not have coaches.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the document type code for the document with the id 2.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the number of invoices and the invoice total from California.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the physicians' employee ids together with their primary affiliation departments' ids.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the name of the pilots who have flied for both a company that mainly provide 'Cargo' services and a company that runs 'Catering services' activities.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with name of all amenities which Anonymous Donor Hall has, and sort the results in alphabetic order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the names of the schools without any endowment.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with all cities of addresses in alphabetical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the name of rooms with king or queen bed.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which customers have both \"On Road\" and \"Shipped\" as order status? Make a Table with the customer ids.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "How many staff does each project has? Make a Table with the project id and the number in an ascending order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which city has the most addresses? Create a table with the city name, number of addresses, and city id.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with all different genre types.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the ids of all distinct orders ordered by placed date.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the distinct names of the instructors, ordered by name.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "How many employees does each role have? Create a matrix with role description, id and number of employees.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with the names and the locations that the enzymes can make an effect.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with all company names with a book published by Alyson.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the description of the outcomes for all projects.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the names of patients who have made appointments.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the id of students who registered course statistics in the order of registration date.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with all names of courses with 1 credit?",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Which film is rented at a fee of 0.99 and has less than 3 in the inventory? Make an excel with the film title and id.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the name of film studio that have the most number of films.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the builders of railways in ascending alphabetical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the name of artworks that are not nominated.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with all the distinct stations from which a trip of duration below 100 started.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with all people names in the order of their date of birth from old to young.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create an excel with the first name middle name and last name of all staff.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make a Table with all the names of schools with an endowment amount smaller than or equal to 10.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "How many problems does the product with the most problems have? Create a table with the number of the problems and product name.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a matrix with the titles of books that are not published.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with all tracks bought by customer Daan Peeters.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the distinct carriers of phones with memories bigger than 32.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the names of counties in descending order of population.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the phone numbers of all employees.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Make an excel with the name of artworks in ascending alphabetical order.",
+    "sentiment": "TABLE_VISU"
+  },
+  {
+    "content": "Create a table with the names of perpetrators in descending order of the year.",
+    "sentiment": "TABLE_VISU"
+  }
+]

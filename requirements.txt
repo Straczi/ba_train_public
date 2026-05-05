@@ -1,0 +1,15 @@
+torch
+transformers
+datasets
+evaluate
+numpy
+scikit-learn
+huggingface_hub
+peft
+pandas
+inquirer
+prettytable
+protobuf
+tiktoken
+sentencepiece
+matplotlib
